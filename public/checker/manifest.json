@@ -1,0 +1,10 @@
+{
+  "name": "WebApp CCR",
+  "short_name": "Checker",
+  "description": "Offline Checker Module",
+  "start_url": "/checker/",
+  "scope": "/checker/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a"
+}

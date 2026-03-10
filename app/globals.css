@@ -1,5 +1,16 @@
 @import "tailwindcss";
-@plugin "flowbite-react/plugin/tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
 @source "../.flowbite-react/class-list.json";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+
+:root {
+  --chart-color: 59 130 246; /* blue-500 */
+  --font-chart: #000000 
+}
+
+.dark {
+  --chart-color: 16 185 129; /* emerald-500 */
+  --font-chart: #ffffff 
+}
